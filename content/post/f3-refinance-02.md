@@ -1,5 +1,5 @@
 ---
-date : '2026-11-23'
+date : '2026-11-16'
 title : 'F3 Refinancing for Expats: Part 2 - Should You Refinance? The Decision Framework'
 slug: f3-refinance-02-should-you-refinance
 tags: 

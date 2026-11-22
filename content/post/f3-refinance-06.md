@@ -1,5 +1,5 @@
 ---
-date : '2026-11-27'
+date : '2026-11-20'
 title : 'F3 Refinancing for Expats: Part 6 - Advanced Optimization: Special Situations'
 slug: f3-refinance-06-advanced-optimization
 tags: 

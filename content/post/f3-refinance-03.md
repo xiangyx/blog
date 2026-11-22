@@ -1,5 +1,5 @@
 ---
-date : '2026-11-24'
+date : '2026-11-17'
 title : 'F3 Refinancing for Expats: Part 3 - Your Options Compared: F3 vs F5 vs F10 vs F30'
 slug: f3-refinance-03-loan-options-compared
 tags: 

@@ -1,5 +1,5 @@
 ---
-date : '2026-11-28'
+date : '2026-11-21'
 title : 'F3 Refinancing for Expats: Part 7 - Common Mistakes, Misconceptions & Red Flags'
 slug: f3-refinance-07-mistakes-misconceptions
 tags: 

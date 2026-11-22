@@ -1,5 +1,5 @@
 ---
-date : '2026-11-22'
+date : '2026-11-15'
 title : 'F3 Refinancing for Expats: Part 1 - How Danish Mortgage Loans Actually Work'
 slug: f3-refinance-01-how-danish-mortgages-work
 tags: 

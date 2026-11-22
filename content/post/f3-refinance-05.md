@@ -1,5 +1,5 @@
 ---
-date : '2026-11-26'
+date : '2026-11-19'
 title : 'F3 Refinancing for Expats: Part 5 - The Refinancing Process: Step-by-Step & What to Watch'
 slug: f3-refinance-05-refinancing-process
 tags: 

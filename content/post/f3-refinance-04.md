@@ -1,5 +1,5 @@
 ---
-date : '2026-11-25'
+date : '2026-11-18'
 title : 'F3 Refinancing for Expats: Part 4 - Interest Rate Scenarios: What If Rates Move?'
 slug: f3-refinance-04-rate-scenarios
 tags: 
