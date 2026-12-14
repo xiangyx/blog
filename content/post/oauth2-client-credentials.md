@@ -75,12 +75,12 @@ Gotchas:
 - **ACL check.** When using an ACL, validate **both** `appid` **and** `iss`. Checking only the app ID is not enough.
 - **Admin consent URL.** Send the admin to the admin consent endpoint:
 
-  ```http
-  GET https://login.microsoftonline.com/{tenant}/adminconsent
-      ?client_id={app-id}
-      &state=12345
-      &redirect_uri=http://localhost/myapp/permissions
-  ```
+```http
+GET https://login.microsoftonline.com/{tenant}/adminconsent
+    ?client_id={app-id}
+    &state=12345
+    &redirect_uri=http://localhost/myapp/permissions
+```
 
   On success, the redirect comes back with `?tenant=...&state=...&admin_consent=True`. On failure, it carries `?error=permission_denied&...`.
 
