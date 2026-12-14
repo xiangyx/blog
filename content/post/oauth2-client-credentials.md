@@ -123,6 +123,14 @@ client_id={app-id}
 
 The request is identical to the certificate one. The difference is where the assertion comes from: it is a token issued to the workload by its own platform. Examples are a Kubernetes service account token or a GitHub Actions OIDC token. Entra ID trusts that token because of the federated identity credential configured on the app.
 
+> **Side note: Managed identity vs federated credential**
+>
+> If your app runs on Azure (for example Azure Functions, App Service, AKS, VM), use **managed identity** first. It is also secretless and usually simpler than creating a separate app registration with federated credentials.
+>
+> For an Azure Function with a **system-assigned identity**, you don't "request API permissions" from the Function app UI like a normal app registration. Instead, grant the API permission by assigning the Function identity's **service principal** to an **app role** exposed by your API (Enterprise applications -> API app -> Users and groups -> Add assignment).
+>
+> Keep federated credentials for workloads outside Azure or CI/CD platforms (GitHub Actions, external Kubernetes, other OIDC issuers).
+
 ## Key parameters cheat sheet
 
 | Parameter                            | Notes                                                                                                                                                                      |
@@ -140,6 +148,6 @@ On failure, `/token` returns `400 Bad Request` with `error`, `error_description`
 ## Takeaways
 
 - Client credentials = **app-only identity**. Authorization comes from **app roles** (admin consent) or a **resource-side ACL**.
-- Pick the credential in this order: **federated credential > certificate > secret**. (Inside Azure, a *managed identity* gets you the same "no secret" benefit.)
+- Pick the credential in this order: **managed identity (Azure-hosted) > federated credential (external OIDC) > certificate > secret**.
 - Don't parse or validate tokens for APIs you don't own (e.g. Graph). Their format may change, and they may be encrypted.
 - Use **MSAL** (`ConfidentialClientApplication.AcquireTokenForClient`) instead of raw HTTP where possible.
