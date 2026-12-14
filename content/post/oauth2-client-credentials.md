@@ -74,14 +74,10 @@ Gotchas:
 - **Role-less tokens.** Entra ID will issue app-only tokens **without** a `roles` claim, because the ACL pattern depends on it. Your API must therefore always check permissions. To block role-less tokens entirely, enable **"Assignment required"** on the API's enterprise app.
 - **ACL check.** When using an ACL, validate **both** `appid` **and** `iss`. Checking only the app ID is not enough.
 - **Admin consent URL.** Send the admin to the admin consent endpoint:
-
-```http
-GET https://login.microsoftonline.com/{tenant}/adminconsent
-    ?client_id={app-id}
-    &state=12345
-    &redirect_uri=http://localhost/myapp/permissions
-```
-
+  ```http
+  GET /{tenant}/adminconsent?client_id={app-id}&state=12345&redirect_uri=http%3A%2F%2Flocalhost%2Fmyapp%2Fpermissions HTTP/1.1
+  Host: login.microsoftonline.com
+  ```
   On success, the redirect comes back with `?tenant=...&state=...&admin_consent=True`. On failure, it carries `?error=permission_denied&...`.
 
 ## Authentication options: how the app proves who it is
